@@ -1,0 +1,23 @@
+# Папки, генерируемые Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Папки и файлы IDE
+.vs/
+.vscode/
+*.unityproj
+*.csproj
+*.sln
+*.suo
+*.slnx
+*.user
+*.userprefs
+
+# Прочее
+/studing/
+*.tmp
